@@ -1,4 +1,4 @@
-ARG DEBIAN_VERSION=13.7
+ARG DEBIAN_VERSION=13.8
 ARG IMAGE_NAME=podman
 
 FROM docker.io/gautada/debian:${DEBIAN_VERSION} AS container
